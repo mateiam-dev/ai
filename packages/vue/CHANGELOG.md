@@ -1,5 +1,11 @@
 # @ai-sdk/vue
 
+## 4.0.202
+
+### Patch Changes
+
+- ai@7.1.12
+
 ## 4.0.201
 
 ### Patch Changes

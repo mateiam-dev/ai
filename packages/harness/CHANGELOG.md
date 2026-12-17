@@ -1,5 +1,12 @@
 # @ai-sdk/harness
 
+## 2.0.4
+
+### Patch Changes
+
+- af18c7a: feat(harness): expose to harness adapters whether they are allowed to run ungated built-in tools
+  - ai@7.1.12
+
 ## 2.0.3
 
 ### Patch Changes

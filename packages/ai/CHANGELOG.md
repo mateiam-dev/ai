@@ -1,5 +1,13 @@
 # ai
 
+## 7.1.12
+
+### Patch Changes
+
+- Updated dependencies [ec3590a]
+- Updated dependencies [8918723]
+  - @ai-sdk/gateway@4.0.174
+
 ## 7.1.11
 
 ### Patch Changes
